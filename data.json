@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T23:21:32Z",
+  "updatedAt": "2026-12-08T08:21:09Z",
   "current": {
     "name": "[TITLE UNAVAILABLE]",
     "ccu": 0,
@@ -67,6 +67,10 @@
     },
     {
       "time": "2026-12-07T23:21:32Z",
+      "ccu": 0
+    },
+    {
+      "time": "2026-12-08T08:21:09Z",
       "ccu": 0
     }
   ],
@@ -299,6 +303,6 @@
     ],
     "active": []
   },
-  "analyticsUpdatedDate": "2026-12-07",
+  "analyticsUpdatedDate": "2026-12-08",
   "analyticsConfigured": true
 }
