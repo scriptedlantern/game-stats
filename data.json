@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T05:03:56Z",
+  "updatedAt": "2026-12-09T18:51:00Z",
   "current": {
     "name": "[TITLE UNAVAILABLE]",
     "ccu": 0,
@@ -9,10 +9,6 @@
     "dislikes": null
   },
   "ccuHistory": [
-    {
-      "time": "2026-12-02T09:21:27Z",
-      "ccu": 0
-    },
     {
       "time": "2026-12-03T11:48:04Z",
       "ccu": 0
@@ -75,6 +71,10 @@
     },
     {
       "time": "2026-12-09T05:03:56Z",
+      "ccu": 0
+    },
+    {
+      "time": "2026-12-09T18:51:00Z",
       "ccu": 0
     }
   ],
