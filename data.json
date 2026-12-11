@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T07:57:40Z",
+  "updatedAt": "2026-12-11T01:17:09Z",
   "current": {
     "name": "[TITLE UNAVAILABLE]",
     "ccu": 0,
@@ -9,10 +9,6 @@
     "dislikes": null
   },
   "ccuHistory": [
-    {
-      "time": "2026-12-03T11:48:04Z",
-      "ccu": 0
-    },
     {
       "time": "2026-12-04T07:25:54Z",
       "ccu": 0
@@ -79,6 +75,10 @@
     },
     {
       "time": "2026-12-10T07:57:40Z",
+      "ccu": 0
+    },
+    {
+      "time": "2026-12-11T01:17:09Z",
       "ccu": 0
     }
   ],
@@ -311,6 +311,6 @@
     ],
     "active": []
   },
-  "analyticsUpdatedDate": "2026-12-10",
+  "analyticsUpdatedDate": "2026-12-11",
   "analyticsConfigured": true
 }
